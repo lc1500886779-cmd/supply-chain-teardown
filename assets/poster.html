@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:640px;overflow:hidden}
+body{background:#FAF7F1;color:#1A1917;font-family:"Microsoft YaHei","PingFang SC",sans-serif;position:relative}
+
+.bar{position:absolute;left:0;top:0;width:9px;height:640px;background:#A8322A}
+.wrap{position:absolute;left:70px;top:0;right:0;height:640px;padding:46px 72px 44px 0}
+.left{width:760px;height:100%;display:flex;flex-direction:column}
+
+.kicker{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.2em;color:#8A857D}
+.kicker i{width:8px;height:8px;background:#A8322A;display:block;flex:0 0 8px}
+.kicker b{color:#A8322A;font-weight:600}
+
+h1{font-family:"STZhongsong","华文中宋",serif;font-weight:400;font-size:82px;line-height:1.12;letter-spacing:.015em;margin-top:30px}
+.en{font-size:14px;letter-spacing:.46em;color:#A8322A;margin-top:16px;font-weight:600}
+.desc{font-size:20px;line-height:1.75;color:#4F4B45;margin-top:26px;letter-spacing:.01em}
+.rule{height:1px;background:#D5CEC2;margin-top:28px}
+
+.layers{display:flex;gap:40px;margin-top:22px}
+.layer .n{font-family:"STZhongsong",serif;font-size:12px;color:#A8322A;letter-spacing:.12em}
+.layer .t{font-family:"STZhongsong",serif;font-size:21px;margin-top:5px;letter-spacing:.02em}
+.layer .s{font-size:12px;color:#8A857D;margin-top:5px;line-height:1.5}
+
+.foot{position:absolute;left:70px;bottom:44px;width:760px;display:flex;align-items:center;justify-content:space-between}
+.repo{font-family:Consolas,"Courier New",monospace;font-size:13.5px;color:#4F4B45}
+.foot .mit{font-size:11px;letter-spacing:.16em;color:#8A857D}
+
+.stats{position:absolute;right:72px;top:52px;width:300px;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #D5CEC2;border-left:1px solid #D5CEC2}
+.cell{padding:22px 18px 20px;border-right:1px solid #D5CEC2;border-bottom:1px solid #D5CEC2;min-height:150px}
+.cell .num{font-family:"STZhongsong","华文中宋",serif;font-size:62px;line-height:1;color:#A8322A;letter-spacing:-.01em}
+.cell .num small{font-size:18px;color:#A8322A;margin-left:2px}
+.cell .cap{font-size:12.5px;color:#4F4B45;margin-top:12px;line-height:1.5;letter-spacing:.02em}
+
+.tag{position:absolute;right:72px;top:452px;width:300px;border:1px solid #D5CEC2;background:#fff;padding:16px 18px}
+.tag .q{font-family:"STZhongsong",serif;font-size:16px;line-height:1.7;color:#1A1917}
+.tag .q span{color:#A8322A}
+.tag .by{font-size:11px;letter-spacing:.14em;color:#8A857D;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<div class="wrap">
+  <div class="left">
+    <div class="kicker"><i></i>供应链背调 · <b>AGENT SKILL</b> · 开源</div>
+    <h1>供应链底裤<br>大搜刮术</h1>
+    <div class="en">SUPPLY CHAIN TEARDOWN</div>
+    <div class="desc">把一个品牌，从官网看起来的样子，<br>扒到物理上真实存在的样子。</div>
+    <div class="rule"></div>
+    <div class="layers">
+      <div class="layer"><div class="n">01 / 品牌层</div><div class="t">它卖给谁</div><div class="s">官网 · 地区站 · 访谈</div></div>
+      <div class="layer"><div class="n">02 / 主体层</div><div class="t">股权怎么穿</div><div class="s">工商 · 年报 · 变更记录</div></div>
+      <div class="layer"><div class="n">03 / 产能层</div><div class="t">谁在造、造多少</div><div class="s">提单 · 招聘 · 门牌 · 商标</div></div>
+    </div>
+    <div class="foot">
+      <div class="repo">github.com/lc1500886779-cmd/supply-chain-teardown</div>
+      <div class="mit">MIT</div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="cell"><div class="num">13</div><div class="cap">条心法</div></div>
+    <div class="cell"><div class="num">04</div><div class="cap">份参考手册</div></div>
+    <div class="cell"><div class="num">12</div><div class="cap">节报告结构</div></div>
+    <div class="cell"><div class="num">3</div><div class="cap">分钟筛一封询盘</div></div>
+  </div>
+  <div class="tag">
+    <div class="q">每条信息带出处<br>每个推断带<span>失效条件</span></div>
+    <div class="by">OPEN SOURCE · 欢迎 PR</div>
+  </div>
+</div>
+</body>
+</html>

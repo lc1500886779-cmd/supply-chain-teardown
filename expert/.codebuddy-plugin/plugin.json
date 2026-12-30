@@ -1,0 +1,43 @@
+{
+  "name": "supply-chain-digger",
+  "version": "1.0.0",
+  "description": "Traces an overseas brand's legal entities, real manufacturing capacity and contract factories, then delivers a sourced due-diligence report with explicit evidence boundaries.",
+  "author": {
+    "name": "6老师",
+    "email": "noreply@workbuddy.local"
+  },
+  "agents": ["./agents/supply-chain-digger.md"],
+
+  "expertType": "agent",
+  "agentName": "supply-chain-digger",
+
+  "displayName": {
+    "en": "Factory Digger",
+    "zh": "扒厂人"
+  },
+  "profession": {
+    "en": "Overseas Supply Chain Investigator",
+    "zh": "海外客户供应链扒底裤师"
+  },
+  "displayDescription": {
+    "en": "Give it a brand name and it traces every legal entity, the real manufacturing footprint, contract factories and site addresses, backed by customs and hiring records.",
+    "zh": "给个品牌名，扒出各国主体、真实产能、代工厂与门牌地址，用工商海关交叉印证，出带取证边界的背调报告。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "背调一个品牌：它有没有自有工厂，代工厂是哪几家",
+    "en": "Investigate this brand: does it own factories, and who are its contract manufacturers?"
+  },
+  "plugin": "supply-chain-digger",
+  "tags": [
+    { "en": "Supply chain due diligence", "zh": "供应链背调" },
+    { "en": "Factory tracing", "zh": "代工厂溯源" },
+    { "en": "Client due diligence", "zh": "客户尽调" }
+  ],
+  "quickPrompts": [
+    { "en": "Investigate this brand: does it own factories, and who are its contract manufacturers?", "zh": "背调一个品牌：它有没有自有工厂，代工厂是哪几家" },
+    { "en": "Is this brand's supply chain in China or Vietnam, and how much capacity has moved?", "zh": "这个海外品牌的供应链在中国还是越南，产能搬走多少了" },
+    { "en": "Does it run its own DTC site, and does it sell on Alibaba or Amazon?", "zh": "它有独立站吗，阿里国际站和 Amazon 上有没有店铺" }
+  ]
+}
